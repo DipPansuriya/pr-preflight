@@ -4,11 +4,10 @@ from __future__ import annotations
 
 import argparse
 import sys
-from dataclasses import dataclass
 from pathlib import Path
 
 from . import __version__
-from .checks import Result, run_checks
+from .checks import run_checks
 from .context import (
     Context,
     _base_ref,
@@ -47,79 +46,49 @@ def _template(docs: list[Document]) -> str | None:
     return templates[0].text if templates else None
 
 
-class PreflightError(Exception):
-    pass
-
-
-def get_rules(
-    repo: str | None, ref: str | None = None, use_llm: bool = False
-) -> tuple[str, list[Rule], list[Document]]:
-    """Rules of a GitHub repository (owner/name) or a local path."""
-    if repo and "/" in repo and not Path(repo).exists():
-        docs = GitHub().documents(repo, ref)
+def cmd_rules(args: argparse.Namespace) -> int:
+    if args.repo and "/" in args.repo and not Path(args.repo).exists():
+        repo, docs = args.repo, GitHub().documents(args.repo, args.ref)
     else:
-        root = Path(repo or ".").resolve()
+        root = Path(args.repo or ".").resolve()
         repo, docs = root.name, local_documents(root)
-    return repo, load_rules(docs, use_llm), docs
+    rules = load_rules(docs, args.llm)
+    if args.json:
+        print(to_json(repo, rules, documents=[d.path for d in docs]))
+    else:
+        print(render_rules(repo, rules, use_color()), end="")
+    return 0
 
 
-@dataclass
-class CheckRun:
-    repo: str
-    branch: str
-    base: str
-    ctx: Context
-    results: list[Result]
-
-    @property
-    def blocking(self) -> bool:
-        return any(r.blocking for r in self.results)
-
-    def header(self) -> str:
-        return (
-            f"pr-preflight · {self.repo} · {self.branch} → {self.base} "
-            f"({len(self.ctx.commits)} commits, {len(self.ctx.files)} files)"
-        )
-
-
-def run_check(
-    path: str | Path = ".",
-    *,
-    repo: str | None = None,
-    base: str | None = None,
-    pr: int | None = None,
-    title: str | None = None,
-    body: str | None = None,
-    used_ai: bool | None = None,
-    agent: bool = False,
-    use_llm: bool = False,
-) -> CheckRun:
-    """Check the branch checked out at ``path`` against the target's rules."""
+def cmd_check(args: argparse.Namespace) -> int:
     gh = GitHub()
-    root = Path(git(Path(path), "rev-parse", "--show-toplevel").strip())
+    root = Path(git(Path(args.path), "rev-parse", "--show-toplevel").strip())
     found = remote_slug(root)
-    remote, slug = found if found else (None, None)
-    repo = repo or slug
+    remote, repo = found if found else (None, None)
+    repo = args.repo or repo
     if not repo:
-        raise PreflightError("Could not find a GitHub remote; pass --repo owner/name.")
+        print(
+            "Could not find a GitHub remote; pass --repo owner/name.", file=sys.stderr
+        )
+        return 2
 
     default = gh.default_branch(repo)
     docs = gh.documents(repo, default) or local_documents(root)
-    rules = load_rules(docs, use_llm)
+    rules = load_rules(docs, args.llm)
 
-    ctx = Context(repo=repo, root=root, agent=agent, used_ai=used_ai)
-    data = gh.get(f"repos/{repo}/pulls/{pr}") if pr else None
-    if data:
-        ctx.title, ctx.body = data["title"], data.get("body") or ""
-        ctx.base = data["base"]["ref"]
-    base_ref = _base_ref(root, remote, base or ctx.base or default)
-    ctx.base = base or ctx.base or default
+    ctx = Context(repo=repo, root=root, agent=args.agent, used_ai=args.ai)
+    pr = gh.get(f"repos/{repo}/pulls/{args.pr}") if args.pr else None
+    if pr:
+        ctx.title, ctx.body = pr["title"], pr.get("body") or ""
+        ctx.base = pr["base"]["ref"]
+    base_ref = _base_ref(root, remote, args.base or ctx.base or default)
+    ctx.base = args.base or ctx.base or default
     if base_ref:
         ctx.commits, ctx.files = local_changes(root, base_ref)
-    if title:
-        ctx.title = title
-    if body is not None:
-        ctx.body = body
+    if args.title:
+        ctx.title = args.title
+    if args.body_file:
+        ctx.body = Path(args.body_file).read_text()
     if ctx.title is None and ctx.commits:
         ctx.title = ctx.commits[-1].subject
     if ctx.body is not None:
@@ -131,39 +100,15 @@ def run_check(
 
     results = run_checks(rules, ctx, _template(docs))
     branch = git(root, "rev-parse", "--abbrev-ref", "HEAD").strip()
-    return CheckRun(repo, branch, ctx.base, ctx, results)
-
-
-def cmd_rules(args: argparse.Namespace) -> int:
-    repo, rules, docs = get_rules(args.repo, args.ref, args.llm)
     if args.json:
-        print(to_json(repo, rules, documents=[d.path for d in docs]))
+        print(to_json(repo, results, branch=branch, base=ctx.base))
     else:
-        print(render_rules(repo, rules, use_color()), end="")
-    return 0
-
-
-def cmd_check(args: argparse.Namespace) -> int:
-    try:
-        run = run_check(
-            args.path,
-            repo=args.repo,
-            base=args.base,
-            pr=args.pr,
-            title=args.title,
-            body=Path(args.body_file).read_text() if args.body_file else None,
-            used_ai=args.ai,
-            agent=args.agent,
-            use_llm=args.llm,
+        header = (
+            f"pr-preflight · {repo} · {branch} → {ctx.base} "
+            f"({len(ctx.commits)} commits, {len(ctx.files)} files)"
         )
-    except PreflightError as exc:
-        print(exc, file=sys.stderr)
-        return 2
-    if args.json:
-        print(to_json(run.repo, run.results, branch=run.branch, base=run.base))
-    else:
-        print(render_results(run.header(), run.results, use_color()), end="")
-    return 1 if run.blocking else 0
+        print(render_results(header, results, use_color()), end="")
+    return 1 if any(r.blocking for r in results) else 0
 
 
 def build_parser() -> argparse.ArgumentParser:
@@ -180,9 +125,6 @@ def build_parser() -> argparse.ArgumentParser:
     )
     rules.add_argument("--ref", help="Branch, tag or commit to read (GitHub only).")
 
-    sub.add_parser(
-        "mcp", help="Run an MCP server for AI agents (needs pr-preflight[mcp])."
-    )
     check = sub.add_parser("check", help="Check your branch against the rules.")
     check.add_argument("--path", default=".", help="Local clone (default: .)")
     check.add_argument(
@@ -224,22 +166,10 @@ def build_parser() -> argparse.ArgumentParser:
 
 def main(argv: list[str] | None = None) -> int:
     argv = sys.argv[1:] if argv is None else argv
-    if not argv or argv[0] not in (
-        "rules",
-        "check",
-        "mcp",
-        "-h",
-        "--help",
-        "--version",
-    ):
+    if not argv or argv[0] not in ("rules", "check", "-h", "--help", "--version"):
         argv = ["check", *argv]
     args = build_parser().parse_args(argv)
     try:
-        if args.command == "mcp":
-            from .mcp_server import main as serve
-
-            serve()
-            return 0
         return {"rules": cmd_rules, "check": cmd_check}[args.command](args)
     except (RuntimeError, LookupError, OSError) as exc:
         print(f"pr-preflight: {exc}", file=sys.stderr)

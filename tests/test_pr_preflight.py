@@ -1,8 +1,4 @@
-import asyncio
 import json
-import sys
-
-import pytest
 
 from pr_preflight import llm
 from pr_preflight.checks import FAIL, MANUAL, PASS, WARN, run_checks
@@ -149,29 +145,3 @@ def test_local_documents_finds_templates(tmp_path):
     (tmp_path / "AGENTS.md").write_text("x")
     paths = [d.path for d in local_documents(tmp_path)]
     assert paths == ["AGENTS.md", ".github/PULL_REQUEST_TEMPLATE/feature.md"]
-
-
-def test_mcp_server_over_stdio(tmp_path):
-    mcp = pytest.importorskip("mcp")
-    from mcp.client.stdio import stdio_client
-
-    (tmp_path / "CONTRIBUTING.md").write_text("You must sign the CLA.\n")
-
-    async def session():
-        params = mcp.StdioServerParameters(
-            command=sys.executable, args=["-m", "pr_preflight.cli", "mcp"]
-        )
-        async with stdio_client(params) as (read, write):
-            async with mcp.ClientSession(read, write) as client:
-                await client.initialize()
-                tools = {t.name for t in (await client.list_tools()).tools}
-                rules = await client.call_tool("get_rules", {"repo": str(tmp_path)})
-                bad = await client.call_tool("check_branch", {"path": str(tmp_path)})
-                return tools, rules, bad
-
-    tools, rules, bad = asyncio.run(session())
-    assert tools == {"get_rules", "check_branch"}
-    data = json.loads(rules.content[0].text)
-    assert [r["id"] for r in data["rules"]] == ["cla"]
-    assert getattr(bad, "is_error", None) or getattr(bad, "isError", None)
-    assert "not a git repository" in bad.content[0].text

@@ -95,42 +95,6 @@ PR_PREFLIGHT_LLM_MODEL=mlx-community/Qwen3-14B-4bit pr-preflight rules astral-sh
 
 Responses are cached in `~/.cache/pr-preflight/llm/`.
 
-## For AI agents (MCP server)
-
-`pr-preflight` includes an [MCP](https://modelcontextprotocol.io) server, so coding
-agents can read a project's rules before they work on it and check a branch before
-opening a PR. It exposes two read-only tools:
-
-- **`get_rules(repo, ref?)`**: the rules of `owner/name` or a local path, with quotes.
-- **`check_branch(path, pr?, title?, body?, used_ai?, base?, repo?)`**: checks the
-  branch in a local clone. Rules written for agents (such as "do not open PRs" in
-  `AGENTS.md`) are applied, and `blocking` is true if a required rule fails.
-
-Install it with the `mcp` extra and add it to your client:
-
-```bash
-# GitHub Copilot CLI
-copilot mcp add pr-preflight -- uvx --from 'pr-preflight[mcp]' pr-preflight mcp
-
-# Claude Code
-claude mcp add pr-preflight -- uvx --from 'pr-preflight[mcp]' pr-preflight mcp
-```
-
-Other clients (VS Code, Cursor, ...) use the same command in their JSON config:
-
-```json
-{
-  "mcpServers": {
-    "pr-preflight": {
-      "command": "uvx",
-      "args": ["--from", "pr-preflight[mcp]", "pr-preflight", "mcp"]
-    }
-  }
-}
-```
-
-Without `uvx`: `pip install 'pr-preflight[mcp]'` and use the command `pr-preflight mcp`.
-
 ## What it detects
 
 18 rule types: AI ban, AI disclosure, AI accountability, agent restrictions,
