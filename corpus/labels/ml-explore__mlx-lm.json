@@ -1,0 +1,57 @@
+{
+  "repo": "ml-explore/mlx-lm",
+  "rules": [
+    {
+      "id": "ai_accountability",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "What is not allowed is submitting code you do not",
+      "params": {}
+    },
+    {
+      "id": "ai_disclosure",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "and must explicitly disclose the manner in which AI was employed.",
+      "params": {}
+    },
+    {
+      "id": "agent_restrictions",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "Do NOT run `git push` or create a PR on behalf of the user",
+      "params": {
+        "actions": [
+          "write PR descriptions",
+          "write commit messages",
+          "respond to comments",
+          "push",
+          "open PRs"
+        ]
+      }
+    },
+    {
+      "id": "pr_template",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "When creating a pull request to add new models, the pull request template",
+      "params": {}
+    },
+    {
+      "id": "tests_required",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "Make sure new code is covered by tests. Add new tests if not, and confirm",
+      "params": {}
+    },
+    {
+      "id": "run_checks",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "Format the code with `uvx pre-commit run --all` before submitting a pull",
+      "params": {
+        "command": "uvx pre-commit run --all"
+      }
+    }
+  ]
+}

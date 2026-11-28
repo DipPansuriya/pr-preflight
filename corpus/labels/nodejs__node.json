@@ -1,0 +1,71 @@
+{
+  "repo": "nodejs/node",
+  "rules": [
+    {
+      "id": "agent_restrictions",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "Automated pull requests must not be created without",
+      "params": {
+        "actions": [
+          "open PRs",
+          "open issues",
+          "post comments",
+          "respond to reviews",
+          "push"
+        ]
+      }
+    },
+    {
+      "id": "dco",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "All commits must be signed off by the human user using `Signed-off-by: Your Name <your@email.example>`",
+      "params": {}
+    },
+    {
+      "id": "ai_disclosure",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "AI-assistance must be acknowledged using the `Assisted-by: <agent name>` annotation.",
+      "params": {}
+    },
+    {
+      "id": "ai_accountability",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "Node.js requires contributors to understand and take full responsibility for",
+      "params": {}
+    },
+    {
+      "id": "commit_format",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "Commits created with agent assistance must follow all",
+      "params": {}
+    },
+    {
+      "id": "tests_required",
+      "level": "recommended",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "1. Include tests for any bug fixes or new features.",
+      "params": {}
+    },
+    {
+      "id": "docs_update",
+      "level": "recommended",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "2. Update documentation if relevant.",
+      "params": {}
+    },
+    {
+      "id": "run_checks",
+      "level": "recommended",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "3. Ensure that `make -j4 test` (UNIX), or `vcbuild test` (Windows) passes.",
+      "params": {
+        "command": "make -j4 test"
+      }
+    }
+  ]
+}

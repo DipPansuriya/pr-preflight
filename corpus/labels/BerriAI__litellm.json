@@ -1,0 +1,78 @@
+{
+  "repo": "BerriAI/litellm",
+  "rules": [
+    {
+      "id": "cla",
+      "level": "required",
+      "file": ".github/CONTRIBUTING.md",
+      "quote": "Before contributing code to LiteLLM, you must sign our [Contributor License Agreement (CLA)](https://cla-assistant.io/BerriAI/litellm).",
+      "params": {}
+    },
+    {
+      "id": "focused_pr",
+      "level": "required",
+      "file": ".github/CONTRIBUTING.md",
+      "quote": "**Keep scope isolated** - Your changes should address 1 specific problem at a time",
+      "params": {}
+    },
+    {
+      "id": "tests_required",
+      "level": "required",
+      "file": ".github/CONTRIBUTING.md",
+      "quote": "**Adding at least 1 test is a hard requirement for all PRs.**",
+      "params": {}
+    },
+    {
+      "id": "run_checks",
+      "level": "required",
+      "file": ".github/CONTRIBUTING.md",
+      "quote": "**Ensure your PR passes all checks**",
+      "params": {
+        "command": "make lint"
+      }
+    },
+    {
+      "id": "commit_format",
+      "level": "required",
+      "file": ".github/CONTRIBUTING.md",
+      "quote": "Commit your changes (must follow Conventional Commits — see above)",
+      "params": {
+        "style": "conventional commits"
+      }
+    },
+    {
+      "id": "pr_title_format",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "Follow conventional commits for commit names and PR titles.",
+      "params": {
+        "style": "conventional commits"
+      }
+    },
+    {
+      "id": "pr_template",
+      "level": "required",
+      "file": ".github/CONTRIBUTING.md",
+      "quote": "**Fill out the PR template**: Provide clear description of changes",
+      "params": {}
+    },
+    {
+      "id": "docs_update",
+      "level": "recommended",
+      "file": ".github/CONTRIBUTING.md",
+      "quote": "**Update documentation**: If you change APIs, update docs",
+      "params": {}
+    },
+    {
+      "id": "agent_restrictions",
+      "level": "required",
+      "file": ".github/PULL_REQUEST_TEMPLATE/general.md",
+      "quote": "AI agents never write here and leave the placeholder line below as is",
+      "params": {
+        "actions": [
+          "write PR descriptions"
+        ]
+      }
+    }
+  ]
+}

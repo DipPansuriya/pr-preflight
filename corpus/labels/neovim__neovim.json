@@ -1,0 +1,56 @@
+{
+  "repo": "neovim/neovim",
+  "rules": [
+    {
+      "id": "ai_disclosure",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "If AI was used for a commit, add a generic `AI-assisted` trailer to the commit message.",
+      "params": {}
+    },
+    {
+      "id": "ai_accountability",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "Review the output yourself before sending a non-Draft PR. Do NOT request",
+      "params": {}
+    },
+    {
+      "id": "tests_required",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "Your PR must include [test coverage][run-tests].",
+      "params": {}
+    },
+    {
+      "id": "focused_pr",
+      "level": "recommended",
+      "file": "CONTRIBUTING.md",
+      "quote": "Avoid cosmetic changes to unrelated files in the same commit.",
+      "params": {}
+    },
+    {
+      "id": "commit_hygiene",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "Use a _rebase workflow_.",
+      "params": {}
+    },
+    {
+      "id": "commit_format",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "Follow the [conventional commits guidelines][conventional_commits] to *make reviews easier* and to make",
+      "params": {
+        "style": "conventional commits"
+      }
+    },
+    {
+      "id": "pr_title_format",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "Do __not__ add labels like `[RFC]` or `[WIP]` in the title to indicate the",
+      "params": {}
+    }
+  ]
+}

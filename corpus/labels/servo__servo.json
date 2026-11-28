@@ -1,0 +1,19 @@
+{
+  "repo": "servo/servo",
+  "rules": [
+    {
+      "id": "pr_template",
+      "level": "recommended",
+      "file": "PULL_REQUEST_TEMPLATE.md",
+      "quote": "Describe the changes that this pull request makes here. This will be the commit message",
+      "params": {}
+    },
+    {
+      "id": "tests_required",
+      "level": "recommended",
+      "file": "PULL_REQUEST_TEMPLATE.md",
+      "quote": "Describe the new automated tests that cover this change or explain why it doesn't require tests.",
+      "params": {}
+    }
+  ]
+}

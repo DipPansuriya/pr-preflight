@@ -1,0 +1,70 @@
+{
+  "repo": "sympy/sympy",
+  "rules": [
+    {
+      "id": "ai_disclosure",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "It must disclose the tool or agent used (and the model) and",
+      "params": {}
+    },
+    {
+      "id": "pr_template",
+      "level": "required",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "Keep all section headings below.",
+      "params": {}
+    },
+    {
+      "id": "ai_accountability",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "All code must be reviewed by a human.",
+      "params": {}
+    },
+    {
+      "id": "pr_title_format",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "Mark AI-opened pull requests with a robot symbol.",
+      "params": {
+        "style": "starts with 🤖 (U+1F916) for AI-opened PRs"
+      }
+    },
+    {
+      "id": "run_checks",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "Ensure all code quality checks pass before committing.",
+      "params": {
+        "command": "python bin/test quality"
+      }
+    },
+    {
+      "id": "agent_restrictions",
+      "level": "recommended",
+      "file": "AGENTS.md",
+      "quote": "Prefer user-written pull request descriptions and comments.",
+      "params": {
+        "actions": [
+          "write PR descriptions",
+          "post comments"
+        ]
+      }
+    },
+    {
+      "id": "changelog_entry",
+      "level": "recommended",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "#### Release Notes",
+      "params": {}
+    },
+    {
+      "id": "issue_first",
+      "level": "recommended",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "#### References to other Issues or PRs",
+      "params": {}
+    }
+  ]
+}

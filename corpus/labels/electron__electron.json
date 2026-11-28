@@ -1,0 +1,49 @@
+{
+  "repo": "electron/electron",
+  "rules": [
+    {
+      "id": "pr_template",
+      "level": "required",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "NOTE: PRs submitted that do not follow this template will be automatically closed.",
+      "params": {}
+    },
+    {
+      "id": "ai_accountability",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "You are responsible for reviewing, understanding, and being able to explain your contributions.",
+      "params": {}
+    },
+    {
+      "id": "run_checks",
+      "level": "recommended",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "`npm test` passes",
+      "params": {
+        "command": "npm test"
+      }
+    },
+    {
+      "id": "tests_required",
+      "level": "recommended",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "tests are [changed or added](https://github.com/electron/electron/blob/main/docs/development/testing.md)",
+      "params": {}
+    },
+    {
+      "id": "docs_update",
+      "level": "recommended",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "relevant API documentation, tutorials, and examples are updated",
+      "params": {}
+    },
+    {
+      "id": "changelog_entry",
+      "level": "required",
+      "file": "CLAUDE.md",
+      "quote": "PR bodies must always include a `Notes:` section as the **last line** of the body.",
+      "params": {}
+    }
+  ]
+}

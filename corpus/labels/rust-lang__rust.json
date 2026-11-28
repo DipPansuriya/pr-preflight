@@ -1,0 +1,53 @@
+{
+  "repo": "rust-lang/rust",
+  "rules": [
+    {
+      "id": "ai_disclosure",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "LLM-assisted contributions must be disclosed as described in the",
+      "params": {}
+    },
+    {
+      "id": "agent_restrictions",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "Never generate or rewrite non-trivial PR descriptions, issue bodies, public",
+      "params": {
+        "actions": [
+          "write PR descriptions",
+          "write issue bodies",
+          "post comments"
+        ]
+      }
+    },
+    {
+      "id": "ai_accountability",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "After committing and before pushing, once ask the user to confirm understanding",
+      "params": {}
+    },
+    {
+      "id": "tests_required",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "Every LLM-created PR must include tests and meet the policy's higher testing",
+      "params": {}
+    },
+    {
+      "id": "run_checks",
+      "level": "recommended",
+      "file": "AGENTS.md",
+      "quote": "After implementing a bug fix, confirm that the same test passes.",
+      "params": {}
+    },
+    {
+      "id": "commit_format",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "Do NOT add `Co-Authored-By` trailers to commits.",
+      "params": {}
+    }
+  ]
+}

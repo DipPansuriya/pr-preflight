@@ -1,0 +1,35 @@
+{
+  "repo": "nltk/nltk",
+  "rules": [
+    {
+      "id": "issue_first",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "We can consider _minor_ enhancements if they are clearly documented in an [NLTK issue](https://github.com/nltk/nltk/issues)",
+      "params": {}
+    },
+    {
+      "id": "issue_approval",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "and are supported by a [team member](https://github.com/orgs/nltk/teams/team-nltk) who is willing to review a PR.",
+      "params": {}
+    },
+    {
+      "id": "run_checks",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "Run all tests before pushing (just execute `tox`) so you will know if your",
+      "params": {
+        "command": "tox"
+      }
+    },
+    {
+      "id": "tests_required",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "Write tests for your new features",
+      "params": {}
+    }
+  ]
+}

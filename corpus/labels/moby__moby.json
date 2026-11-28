@@ -1,0 +1,93 @@
+{
+  "repo": "moby/moby",
+  "rules": [
+    {
+      "id": "issue_first",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "Discuss significant improvements, new features, refactoring, and cleanup proposals in a [GitHub issue](https://github.com/moby/moby/issues) before starting implementation.",
+      "params": {}
+    },
+    {
+      "id": "focused_pr",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "Keep the pull request focused and explain the problem and solution in its description.",
+      "params": {}
+    },
+    {
+      "id": "pr_template",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "Fill in the applicable sections of the [pull request template](.github/PULL_REQUEST_TEMPLATE.md).",
+      "params": {}
+    },
+    {
+      "id": "tests_required",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "Include tests for your changes; see [TESTING.md](TESTING.md) for guidance and test filters.",
+      "params": {}
+    },
+    {
+      "id": "run_checks",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "Use `make test-unit`, `make test-integration`, and `make validate` as appropriate.",
+      "params": {
+        "command": "make validate"
+      }
+    },
+    {
+      "id": "docs_update",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "Include relevant API and reference documentation updates with the code change.",
+      "params": {}
+    },
+    {
+      "id": "changelog_entry",
+      "level": "recommended",
+      "file": "CONTRIBUTING.md",
+      "quote": "For changes worth a user-facing changelog entry, include a brief release note, ideally one sentence.",
+      "params": {}
+    },
+    {
+      "id": "commit_format",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "Use a short imperative summary, prefixed with the affected component for scoped changes, such as `daemon:` or `client:`.",
+      "params": {
+        "style": "scoped commits (component: summary)"
+      }
+    },
+    {
+      "id": "commit_hygiene",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "Rebase on the latest target branch (usually `master`) rather than merging it into your feature branch.",
+      "params": {}
+    },
+    {
+      "id": "dco",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "Every commit must include a `Signed-off-by` trailer",
+      "params": {}
+    },
+    {
+      "id": "ai_disclosure",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "Disclose which tools you used and roughly how much work they did in the issue or PR description, not in commit messages.",
+      "params": {}
+    },
+    {
+      "id": "ai_accountability",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "Review and edit AI-assisted content before posting; you remain responsible for the submission.",
+      "params": {}
+    }
+  ]
+}

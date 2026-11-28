@@ -1,0 +1,88 @@
+{
+  "repo": "pytorch/pytorch",
+  "rules": [
+    {
+      "id": "ai_disclosure",
+      "level": "required",
+      "file": "AI_POLICY.md",
+      "quote": "*AI-generated content in comments, issues, or PRs must be clearly disclosed and",
+      "params": {}
+    },
+    {
+      "id": "ai_accountability",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "You are responsible for reviewing, ensuring the accuracy and the quality of everything you send.",
+      "params": {}
+    },
+    {
+      "id": "agent_restrictions",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "**You may never act autonomously on GitHub.** Do NOT open, edit, comment on,",
+      "params": {
+        "actions": [
+          "open issues or PRs",
+          "edit",
+          "comment",
+          "reply"
+        ]
+      }
+    },
+    {
+      "id": "issue_first",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "**PRs must have an associated \"actionable\" Issue**",
+      "params": {}
+    },
+    {
+      "id": "issue_approval",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "If you just opened the issue, you must wait for a maintainer to review it and mark it actionable before sending a PR for it.",
+      "params": {
+        "label": "actionable"
+      }
+    },
+    {
+      "id": "pr_template",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "**Use issue and PR templates**.",
+      "params": {}
+    },
+    {
+      "id": "run_checks",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "When the user asks you to commit or amend, run `lintrunner -a` before creating",
+      "params": {
+        "command": "lintrunner -a"
+      }
+    },
+    {
+      "id": "tests_required",
+      "level": "recommended",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "- [ ] Added/updated tests",
+      "params": {}
+    },
+    {
+      "id": "docs_update",
+      "level": "recommended",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "- [ ] Updated documentation (if applicable)",
+      "params": {}
+    },
+    {
+      "id": "commit_format",
+      "level": "recommended",
+      "file": "AGENTS.md",
+      "quote": "The commit message should be clear, informative, and have a Test Plan section",
+      "params": {
+        "style": "Test Plan section"
+      }
+    }
+  ]
+}

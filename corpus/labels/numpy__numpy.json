@@ -1,0 +1,45 @@
+{
+  "repo": "numpy/numpy",
+  "rules": [
+    {
+      "id": "commit_format",
+      "level": "recommended",
+      "file": ".github/CONTRIBUTING.md",
+      "quote": "[convention for commit messages](https://numpy.org/devdocs/dev/development_workflow.html#writing-the-commit-message).",
+      "params": {}
+    },
+    {
+      "id": "pr_template",
+      "level": "recommended",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "Describe the PR using the questions below as guidance.",
+      "params": {}
+    },
+    {
+      "id": "ai_disclosure",
+      "level": "required",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "fill out the AI disclosure section below.",
+      "params": {}
+    },
+    {
+      "id": "agent_restrictions",
+      "level": "required",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "All interactions with reviewers must be performed by humans, including the submission of PRs.",
+      "params": {
+        "actions": [
+          "submit PRs",
+          "interact with reviewers"
+        ]
+      }
+    },
+    {
+      "id": "issue_first",
+      "level": "recommended",
+      "file": ".github/CONTRIBUTING.md",
+      "quote": "If you are interested in adding a new feature to NumPy, consider",
+      "params": {}
+    }
+  ]
+}

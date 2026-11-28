@@ -1,0 +1,63 @@
+{
+  "repo": "vuejs/core",
+  "rules": [
+    {
+      "id": "target_branch",
+      "level": "recommended",
+      "file": ".github/contributing.md",
+      "quote": "If your pull request is a feature that adds new API surface, it should be submitted against the `minor` branch.",
+      "params": {
+        "branch": "minor"
+      }
+    },
+    {
+      "id": "commit_format",
+      "level": "required",
+      "file": ".github/contributing.md",
+      "quote": "Commit messages must follow the [commit message convention](./commit-convention.md) so that changelogs can be automatically generated.",
+      "params": {}
+    },
+    {
+      "id": "tests_required",
+      "level": "recommended",
+      "file": ".github/contributing.md",
+      "quote": "Add accompanying test case.",
+      "params": {}
+    },
+    {
+      "id": "issue_first",
+      "level": "recommended",
+      "file": ".github/contributing.md",
+      "quote": "Ideally, you should open a suggestion issue first and have it approved before working on it.",
+      "params": {}
+    },
+    {
+      "id": "issue_approval",
+      "level": "recommended",
+      "file": ".github/contributing.md",
+      "quote": "Ideally, you should open a suggestion issue first and have it approved before working on it.",
+      "params": {}
+    },
+    {
+      "id": "run_checks",
+      "level": "recommended",
+      "file": ".github/contributing.md",
+      "quote": "Make sure tests pass!",
+      "params": {}
+    },
+    {
+      "id": "focused_pr",
+      "level": "recommended",
+      "file": ".github/contributing.md",
+      "quote": "The PR should fix the intended bug **only** and not introduce unrelated changes.",
+      "params": {}
+    },
+    {
+      "id": "pr_title_format",
+      "level": "recommended",
+      "file": ".github/contributing.md",
+      "quote": "If you are resolving a special issue, add `(fix #xxxx[,#xxxx])` (#xxxx is the issue id) in your PR title for a better release log",
+      "params": {}
+    }
+  ]
+}

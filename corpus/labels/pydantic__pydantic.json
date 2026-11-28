@@ -1,0 +1,53 @@
+{
+  "repo": "pydantic/pydantic",
+  "rules": [
+    {
+      "id": "issue_first",
+      "level": "recommended",
+      "file": "CONTRIBUTING.md",
+      "quote": "Unless your change is trivial (typo, docs tweak etc.), please create an issue to discuss the change before",
+      "params": {}
+    },
+    {
+      "id": "issue_approval",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "Any pull request fixing an existing issue without being assigned first will be",
+      "params": {}
+    },
+    {
+      "id": "pr_template",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "Commit your changes, push your branch to GitHub, and create a pull request, following the pull request template.",
+      "params": {}
+    },
+    {
+      "id": "pr_title_format",
+      "level": "recommended",
+      "file": "CONTRIBUTING.md",
+      "quote": "will be used for our changelog entry, it should follow these guidelines:",
+      "params": {
+        "style": "sentence case, imperative mood, no conventional-commit prefix"
+      }
+    },
+    {
+      "id": "run_checks",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "Run tests and linting locally to make sure everything is working as expected.",
+      "params": {
+        "command": "make"
+      }
+    },
+    {
+      "id": "target_branch",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "Push your changes and open a PR against `docs-update`.",
+      "params": {
+        "branch": "docs-update"
+      }
+    }
+  ]
+}

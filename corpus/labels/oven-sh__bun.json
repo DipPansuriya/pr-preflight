@@ -1,0 +1,28 @@
+{
+  "repo": "oven-sh/bun",
+  "rules": [
+    {
+      "id": "tests_required",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "**All changes must be tested** - if you're not testing your changes, you're not done.",
+      "params": {}
+    },
+    {
+      "id": "run_checks",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "**ONLY** push up changes after running `bun bd test <file>` and ensuring your tests pass.",
+      "params": {
+        "command": "bun bd test <file>"
+      }
+    },
+    {
+      "id": "pr_template",
+      "level": "recommended",
+      "file": ".github/pull_request_template.md",
+      "quote": "### What does this PR do?",
+      "params": {}
+    }
+  ]
+}

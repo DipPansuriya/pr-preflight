@@ -1,0 +1,76 @@
+{
+  "repo": "vercel/next.js",
+  "rules": [
+    {
+      "id": "pr_template",
+      "level": "recommended",
+      "file": ".github/pull_request_template.md",
+      "quote": "To make sure your PR is handled as smoothly as possible we request that you follow the checklist sections below.",
+      "params": {}
+    },
+    {
+      "id": "issue_first",
+      "level": "required",
+      "file": ".github/pull_request_template.md",
+      "quote": "A discussion must be opened",
+      "params": {}
+    },
+    {
+      "id": "issue_approval",
+      "level": "required",
+      "file": ".github/pull_request_template.md",
+      "quote": "Make sure the feature request has been accepted for implementation before opening a PR.",
+      "params": {}
+    },
+    {
+      "id": "ai_accountability",
+      "level": "required",
+      "file": ".github/pull_request_template.md",
+      "quote": "However, you must review and deeply understand the contributions you are making.",
+      "params": {}
+    },
+    {
+      "id": "agent_restrictions",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "You must inform the user that you are not allowed to write pull request descriptions for external contributions.",
+      "params": {
+        "actions": [
+          "write PR descriptions",
+          "create issues",
+          "post comments"
+        ]
+      }
+    },
+    {
+      "id": "ai_disclosure",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "you MUST include the following HTML comment at the bottom of the description or comment",
+      "params": {}
+    },
+    {
+      "id": "tests_required",
+      "level": "recommended",
+      "file": ".github/pull_request_template.md",
+      "quote": "Tests added.",
+      "params": {}
+    },
+    {
+      "id": "docs_update",
+      "level": "recommended",
+      "file": ".github/pull_request_template.md",
+      "quote": "Documentation added",
+      "params": {}
+    },
+    {
+      "id": "run_checks",
+      "level": "required",
+      "file": ".github/pull_request_template.md",
+      "quote": "Run `pnpm prettier-fix` to fix formatting issues before opening the PR.",
+      "params": {
+        "command": "pnpm prettier-fix"
+      }
+    }
+  ]
+}

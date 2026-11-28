@@ -1,0 +1,83 @@
+{
+  "repo": "eslint/eslint",
+  "rules": [
+    {
+      "id": "ai_disclosure",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "Whenever you (an AI) create content on GitHub for this project, you **must** include a disclosure",
+      "params": {}
+    },
+    {
+      "id": "cla",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "you’ll be asked to sign our CLA when you send your first pull request",
+      "params": {}
+    },
+    {
+      "id": "issue_first",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "AI-generated PRs are only considered for issues labeled `accepted`",
+      "params": {}
+    },
+    {
+      "id": "issue_approval",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "AI-generated PRs are only considered for issues labeled `accepted`",
+      "params": {
+        "label": "accepted"
+      }
+    },
+    {
+      "id": "agent_restrictions",
+      "level": "recommended",
+      "file": "AGENTS.md",
+      "quote": "maintainer feedback is expected to be answered by a human rather than fed back into an AI",
+      "params": {
+        "actions": [
+          "respond to reviews"
+        ]
+      }
+    },
+    {
+      "id": "tests_required",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "Every new exported function and public class member needs tests, and every bug fix needs a test that fails without the fix.",
+      "params": {}
+    },
+    {
+      "id": "docs_update",
+      "level": "recommended",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "Update documentation for this change (if appropriate)",
+      "params": {}
+    },
+    {
+      "id": "commit_format",
+      "level": "recommended",
+      "file": "AGENTS.md",
+      "quote": "Commits follow Conventional Commits without scopes",
+      "params": {
+        "style": "conventional commits"
+      }
+    },
+    {
+      "id": "pr_title_format",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "The PR title is checked in CI because it becomes the changelog entry.",
+      "params": {}
+    },
+    {
+      "id": "pr_template",
+      "level": "required",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "The following is required for all pull requests:",
+      "params": {}
+    }
+  ]
+}

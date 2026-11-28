@@ -1,0 +1,51 @@
+{
+  "repo": "denoland/deno",
+  "rules": [
+    {
+      "id": "ai_disclosure",
+      "level": "required",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "to help write this PR, you MUST disclose it in the PR description. PRs will be",
+      "params": {}
+    },
+    {
+      "id": "run_checks",
+      "level": "recommended",
+      "file": ".github/CONTRIBUTING.md",
+      "quote": "1. `./x fmt` passes without changing files",
+      "params": {
+        "command": "./x fmt"
+      }
+    },
+    {
+      "id": "pr_title_format",
+      "level": "required",
+      "file": ".github/copilot-instructions.md",
+      "quote": "PR titles are validated by CI (see `.github/workflows/pr.ts`). The title must",
+      "params": {
+        "style": "conventional commits"
+      }
+    },
+    {
+      "id": "issue_first",
+      "level": "recommended",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "2. Ensure there is a related issue and it is referenced in the PR text.",
+      "params": {}
+    },
+    {
+      "id": "tests_required",
+      "level": "recommended",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "3. Ensure there are tests that cover the changes.",
+      "params": {}
+    },
+    {
+      "id": "focused_pr",
+      "level": "required",
+      "file": "CLAUDE.md",
+      "quote": "Keep your changes minimal, don't do drive-by changes in a PR.",
+      "params": {}
+    }
+  ]
+}

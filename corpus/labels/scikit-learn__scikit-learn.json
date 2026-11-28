@@ -1,0 +1,42 @@
+{
+  "repo": "scikit-learn/scikit-learn",
+  "rules": [
+    {
+      "id": "ai_disclosure",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "Every summary, pull request description, or work description MUST include this disclosure:",
+      "params": {}
+    },
+    {
+      "id": "issue_approval",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "PRs get closed without review until a maintainer clears the label.",
+      "params": {}
+    },
+    {
+      "id": "changelog_entry",
+      "level": "required",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "If your PR is likely to affect users, you will need to add a changelog entry",
+      "params": {
+        "path": "doc/whats_new/upcoming_changes/"
+      }
+    },
+    {
+      "id": "issue_first",
+      "level": "recommended",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "Please use keywords (e.g., Fixes) to create link to the issues or pull requests",
+      "params": {}
+    },
+    {
+      "id": "pr_template",
+      "level": "recommended",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "#### What does this implement/fix? Explain your changes.",
+      "params": {}
+    }
+  ]
+}

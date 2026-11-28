@@ -1,0 +1,58 @@
+{
+  "repo": "matplotlib/matplotlib",
+  "rules": [
+    {
+      "id": "pr_template",
+      "level": "recommended",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "Please check the relevant boxes below",
+      "params": {}
+    },
+    {
+      "id": "ai_disclosure",
+      "level": "recommended",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "Describe if and how AI is used.",
+      "params": {}
+    },
+    {
+      "id": "agent_restrictions",
+      "level": "recommended",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "Describe what issue is resolved and why you chose this solution in your own words (no AI please).",
+      "params": {
+        "actions": [
+          "write PR descriptions"
+        ]
+      }
+    },
+    {
+      "id": "tests_required",
+      "level": "recommended",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "New and changed code is [tested](https://matplotlib.org/devdocs/devel/testing.html)",
+      "params": {}
+    },
+    {
+      "id": "docs_update",
+      "level": "recommended",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "Plotting related features are demonstrated in an [example]",
+      "params": {}
+    },
+    {
+      "id": "changelog_entry",
+      "level": "recommended",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "New features and API changes have  [release notes]",
+      "params": {}
+    },
+    {
+      "id": "issue_first",
+      "level": "recommended",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "Use \"Closes #0000\" to link the related issue",
+      "params": {}
+    }
+  ]
+}

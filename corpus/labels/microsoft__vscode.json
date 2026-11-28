@@ -1,0 +1,19 @@
+{
+  "repo": "microsoft/vscode",
+  "rules": [
+    {
+      "id": "pr_template",
+      "level": "recommended",
+      "file": ".github/pull_request_template.md",
+      "quote": "Include a description of the proposed changes and how to test them.",
+      "params": {}
+    },
+    {
+      "id": "issue_first",
+      "level": "recommended",
+      "file": ".github/pull_request_template.md",
+      "quote": "Associate an issue with the Pull Request.",
+      "params": {}
+    }
+  ]
+}

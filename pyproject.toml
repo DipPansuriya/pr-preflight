@@ -1,0 +1,39 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "pr-preflight"
+dynamic = ["version"]
+description = "Check a repository's contribution rules (CONTRIBUTING, AGENTS.md, PR templates) before you open a pull request."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [{ name = "Dip Pansuriya" }]
+keywords = ["github", "pull-request", "contributing", "agents", "ai-policy", "mcp"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Environment :: Console",
+  "Topic :: Software Development :: Version Control :: Git",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.scripts]
+pr-preflight = "pr_preflight.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/DipPansuriya/pr-preflight"
+Issues = "https://github.com/DipPansuriya/pr-preflight/issues"
+
+[tool.hatch.version]
+path = "src/pr_preflight/__init__.py"
+
+[tool.ruff]
+line-length = 88
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["E501"]

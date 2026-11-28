@@ -1,0 +1,63 @@
+{
+  "repo": "sveltejs/svelte",
+  "rules": [
+    {
+      "id": "pr_template",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "When submitting a PR, you **MUST** read",
+      "params": {}
+    },
+    {
+      "id": "run_checks",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "**DO NOT** submit a PR without running the full test suite.",
+      "params": {}
+    },
+    {
+      "id": "pr_title_format",
+      "level": "recommended",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "Prefix your PR title with `feat:`, `fix:`, `chore:`, or `docs:`.",
+      "params": {
+        "style": "feat:/fix:/chore:/docs: prefix"
+      }
+    },
+    {
+      "id": "issue_first",
+      "level": "recommended",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "It's really useful if your PR references an issue where it is discussed ahead of time.",
+      "params": {}
+    },
+    {
+      "id": "tests_required",
+      "level": "recommended",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "Ideally, include a test that fails without this PR but passes with it.",
+      "params": {}
+    },
+    {
+      "id": "changelog_entry",
+      "level": "recommended",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "If this PR changes code within `packages/svelte/src`, add a changeset (`npx changeset`).",
+      "params": {}
+    },
+    {
+      "id": "docs_update",
+      "level": "recommended",
+      "file": "CONTRIBUTING.md",
+      "quote": "If you've changed APIs, update the documentation.",
+      "params": {}
+    },
+    {
+      "id": "focused_pr",
+      "level": "recommended",
+      "file": "CONTRIBUTING.md",
+      "quote": "Make sure the PR does only one thing, otherwise please split it.",
+      "params": {}
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "repo": "vllm-project/vllm",
+  "rules": [
+    {
+      "id": "pr_template",
+      "level": "recommended",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "Summarize the change in 1-2 lines. Link relevant issues and PRs.",
+      "params": {}
+    },
+    {
+      "id": "agent_restrictions",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "Pure code-agent PRs are **not allowed**.",
+      "params": {
+        "actions": [
+          "open PRs"
+        ]
+      }
+    },
+    {
+      "id": "ai_accountability",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "A human submitter must understand and defend the change end-to-end.",
+      "params": {}
+    },
+    {
+      "id": "ai_disclosure",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "Clear statement that AI assistance was used.",
+      "params": {}
+    },
+    {
+      "id": "docs_update",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "must update the rendered docs in the same PR;",
+      "params": {}
+    },
+    {
+      "id": "run_checks",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "The submitting human must review every changed line and run relevant tests.",
+      "params": {}
+    },
+    {
+      "id": "tests_required",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "behavior need a test through a real entry point",
+      "params": {}
+    }
+  ]
+}

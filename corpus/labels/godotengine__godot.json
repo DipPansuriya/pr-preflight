@@ -1,0 +1,61 @@
+{
+  "repo": "godotengine/godot",
+  "rules": [
+    {
+      "id": "ai_disclosure",
+      "level": "required",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "Use of AI must be disclosed and should include a description of how it was used.",
+      "params": {}
+    },
+    {
+      "id": "issue_first",
+      "level": "recommended",
+      "file": "CONTRIBUTING.md",
+      "quote": "discuss the implementation in the bug report first if you are not 100% about",
+      "params": {}
+    },
+    {
+      "id": "focused_pr",
+      "level": "recommended",
+      "file": "CONTRIBUTING.md",
+      "quote": "Try to make simple PRs that handle one specific topic.",
+      "params": {}
+    },
+    {
+      "id": "commit_hygiene",
+      "level": "recommended",
+      "file": "CONTRIBUTING.md",
+      "quote": "When updating your fork with upstream changes, please use ``git pull --rebase``",
+      "params": {}
+    },
+    {
+      "id": "commit_format",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "\"Update my_file.cpp\" won't be accepted.",
+      "params": {}
+    },
+    {
+      "id": "docs_update",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "scripting APIs, you **must** update the class reference to document those.",
+      "params": {}
+    },
+    {
+      "id": "tests_required",
+      "level": "recommended",
+      "file": "CONTRIBUTING.md",
+      "quote": "When fixing a bug or contributing a new feature, we recommend including unit",
+      "params": {}
+    },
+    {
+      "id": "pr_template",
+      "level": "recommended",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "## What problem(s) does this PR solve?",
+      "params": {}
+    }
+  ]
+}

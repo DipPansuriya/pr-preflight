@@ -1,0 +1,74 @@
+{
+  "repo": "go-gitea/gitea",
+  "rules": [
+    {
+      "id": "ai_disclosure",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "contributors must use them responsibly and disclose that use clearly.",
+      "params": {}
+    },
+    {
+      "id": "ai_accountability",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "Only use AI to assist in contributions that you understand well enough to explain, defend, and revise yourself during review.",
+      "params": {}
+    },
+    {
+      "id": "issue_first",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "Significant changes such as new features must go through the change proposal process before they can be accepted.",
+      "params": {}
+    },
+    {
+      "id": "tests_required",
+      "level": "recommended",
+      "file": "CONTRIBUTING.md",
+      "quote": "Manually test the changes and add appropriate automated tests where feasible.",
+      "params": {}
+    },
+    {
+      "id": "run_checks",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "Before submitting a pull request, run the linters (`make lint`, or the scoped `make lint-backend` / `make lint-frontend`)",
+      "params": {
+        "command": "make lint"
+      }
+    },
+    {
+      "id": "focused_pr",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "Don't make changes unrelated to your PR.",
+      "params": {}
+    },
+    {
+      "id": "pr_title_format",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "PR titles must follow the [Conventional Commits](https://www.conventionalcommits.org/) format",
+      "params": {
+        "style": "conventional commits"
+      }
+    },
+    {
+      "id": "commit_format",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "Use Conventional Commits for commit messages and PR titles",
+      "params": {
+        "style": "conventional commits"
+      }
+    },
+    {
+      "id": "docs_update",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "the documentation for that feature must be created or updated in another PR",
+      "params": {}
+    }
+  ]
+}

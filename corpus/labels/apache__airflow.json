@@ -1,0 +1,80 @@
+{
+  "repo": "apache/airflow",
+  "rules": [
+    {
+      "id": "agent_restrictions",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "unavailable, do not publish, push, create or modify GitHub issues or pull",
+      "params": {
+        "actions": [
+          "publish",
+          "push",
+          "create or modify GitHub issues or pull requests"
+        ]
+      }
+    },
+    {
+      "id": "ai_disclosure",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "required Gen-AI disclosure and GitHub-message attribution",
+      "params": {}
+    },
+    {
+      "id": "tests_required",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "Every changed or added behaviour must have a test",
+      "params": {}
+    },
+    {
+      "id": "docs_update",
+      "level": "recommended",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "And in case of new features or big changes remember to adjust the documentation.",
+      "params": {}
+    },
+    {
+      "id": "changelog_entry",
+      "level": "required",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "For significant user-facing changes create newsfragment: `{pr_number}.significant.rst`",
+      "params": {
+        "path": "airflow-core/newsfragments"
+      }
+    },
+    {
+      "id": "commit_format",
+      "level": "recommended",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "Write a good git commit message following this guide: https://chris.beams.io/posts/git-commit/",
+      "params": {
+        "style": "https://chris.beams.io/posts/git-commit/"
+      }
+    },
+    {
+      "id": "issue_first",
+      "level": "required",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "For fundamental code changes, an Airflow Improvement Proposal ([AIP](https://cwiki.apache.org/confluence/display/AIRFLOW/Airflow+Improvement+Proposals)) is needed.",
+      "params": {}
+    },
+    {
+      "id": "run_checks",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "Always format and check Python files with ruff immediately after writing or editing them:",
+      "params": {
+        "command": "uv run ruff format <file_path>"
+      }
+    },
+    {
+      "id": "pr_template",
+      "level": "recommended",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "Please provide above a brief description of the changes made in this pull request.",
+      "params": {}
+    }
+  ]
+}

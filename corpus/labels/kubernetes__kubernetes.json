@@ -1,0 +1,75 @@
+{
+  "repo": "kubernetes/kubernetes",
+  "rules": [
+    {
+      "id": "cla",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "You must sign the [Contributor License Agreement]",
+      "params": {}
+    },
+    {
+      "id": "focused_pr",
+      "level": "recommended",
+      "file": "AGENTS.md",
+      "quote": "Keep changes focused and reviewable",
+      "params": {}
+    },
+    {
+      "id": "tests_required",
+      "level": "recommended",
+      "file": "AGENTS.md",
+      "quote": "Add or update relevant tests.",
+      "params": {}
+    },
+    {
+      "id": "ai_disclosure",
+      "level": "recommended",
+      "file": "AGENTS.md",
+      "quote": "When creating or submitting a pull request, disclose whether AI was used and briefly describe how",
+      "params": {}
+    },
+    {
+      "id": "ai_accountability",
+      "level": "recommended",
+      "file": "AGENTS.md",
+      "quote": "Remind the human author that they are responsible for all submitted changes",
+      "params": {}
+    },
+    {
+      "id": "commit_format",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "Do not put `@mentions` or `fixes #...` keywords in commit messages",
+      "params": {}
+    },
+    {
+      "id": "commit_hygiene",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "Never push a PR containing known-incorrect commits followed by fixups to those commits.",
+      "params": {}
+    },
+    {
+      "id": "pr_template",
+      "level": "recommended",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "#### What this PR does / why we need it:",
+      "params": {}
+    },
+    {
+      "id": "changelog_entry",
+      "level": "required",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "If yes, a release note is required:",
+      "params": {}
+    },
+    {
+      "id": "run_checks",
+      "level": "recommended",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "3. Ensure you have added or ran the appropriate tests for your PR",
+      "params": {}
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "repo": "ggml-org/llama.cpp",
+  "rules": [
+    {
+      "id": "pr_template",
+      "level": "required",
+      "file": ".github/pull_request_template.md",
+      "quote": "IMPORTANT: Please do NOT delete this section, otherwise your PR may be rejected",
+      "params": {}
+    },
+    {
+      "id": "ai_disclosure",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "Fill in the \"AI usage disclosure\" field",
+      "params": {}
+    },
+    {
+      "id": "ai_accountability",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "Make sure the user owns the design choices and can defend them without you.",
+      "params": {}
+    },
+    {
+      "id": "agent_restrictions",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "Ask the user for confirmation before each of these actions:",
+      "params": {
+        "actions": [
+          "git commit",
+          "git push",
+          "gh pr create",
+          "gh pr comment",
+          "gh pr review",
+          "gh issue create",
+          "gh issue comment"
+        ]
+      }
+    },
+    {
+      "id": "commit_format",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "In commit messages, use `Assisted-by: <assistant name>`. Do NOT use `Co-authored-by:`.",
+      "params": {
+        "style": "Assisted-by: <assistant name> trailer"
+      }
+    },
+    {
+      "id": "issue_first",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "Remind them that large changes without prior discussion in an issue are likely to be rejected.",
+      "params": {}
+    },
+    {
+      "id": "tests_required",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "If you modified a `ggml` operator or added a new one, add the corresponding test cases to `test-backend-ops`",
+      "params": {}
+    },
+    {
+      "id": "run_checks",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "Execute [the full CI locally on your machine](ci/README.md) before publishing",
+      "params": {}
+    },
+    {
+      "id": "focused_pr",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "Reduce the scope: one logical change per PR.",
+      "params": {}
+    },
+    {
+      "id": "commit_hygiene",
+      "level": "recommended",
+      "file": "CONTRIBUTING.md",
+      "quote": "If your PR becomes stale, rebase it on top of latest `master` to get maintainers attention",
+      "params": {}
+    }
+  ]
+}

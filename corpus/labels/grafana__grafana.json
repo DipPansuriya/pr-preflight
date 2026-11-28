@@ -1,0 +1,81 @@
+{
+  "repo": "grafana/grafana",
+  "rules": [
+    {
+      "id": "ai_accountability",
+      "level": "required",
+      "file": "AI_POLICY.md",
+      "quote": "You must be able to explain your changes during review.",
+      "params": {}
+    },
+    {
+      "id": "focused_pr",
+      "level": "recommended",
+      "file": "AI_POLICY.md",
+      "quote": "Keep changes focused and of manageable size. (maximum 500 lines of code)",
+      "params": {}
+    },
+    {
+      "id": "tests_required",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "Write or update tests ([testing guide](contribute/style-guides/testing.md)).",
+      "params": {}
+    },
+    {
+      "id": "run_checks",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "Ensure you include and run the appropriate tests as part of your pull request.",
+      "params": {}
+    },
+    {
+      "id": "docs_update",
+      "level": "required",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "In a new feature or configuration option, an update to the documentation is necessary.",
+      "params": {}
+    },
+    {
+      "id": "pr_title_format",
+      "level": "required",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "Name your PR as \"<FeatureArea>: Describe your change\", e.g. Alerting: Prevent race condition.",
+      "params": {
+        "style": "<FeatureArea>: Describe your change"
+      }
+    },
+    {
+      "id": "pr_template",
+      "level": "recommended",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "**What is this feature?**",
+      "params": {}
+    },
+    {
+      "id": "cla",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "Before we can accept your pull request, you need to [sign our CLA](https://grafana.com/docs/grafana/latest/developers/cla/).",
+      "params": {}
+    },
+    {
+      "id": "agent_restrictions",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "Before running `git push`, stop and get explicit human approval.",
+      "params": {
+        "actions": [
+          "push"
+        ]
+      }
+    },
+    {
+      "id": "commit_hygiene",
+      "level": "recommended",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "If you can not merge your Pull Request due to a merge conflict, Rebase it.",
+      "params": {}
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "repo": "ollama/ollama",
+  "rules": [
+    {
+      "id": "issue_first",
+      "level": "recommended",
+      "file": "CONTRIBUTING.md",
+      "quote": "Before opening a non-trivial Pull Request, please open an issue to discuss the change and",
+      "params": {}
+    },
+    {
+      "id": "commit_format",
+      "level": "recommended",
+      "file": "CONTRIBUTING.md",
+      "quote": "The title should look like:",
+      "params": {
+        "style": "<package>: <short description>"
+      }
+    },
+    {
+      "id": "tests_required",
+      "level": "recommended",
+      "file": "CONTRIBUTING.md",
+      "quote": "Please include tests. Strive to test behavior, not implementation.",
+      "params": {}
+    }
+  ]
+}

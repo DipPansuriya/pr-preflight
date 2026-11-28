@@ -1,0 +1,74 @@
+{
+  "repo": "UKGovernmentBEIS/inspect_ai",
+  "rules": [
+    {
+      "id": "issue_first",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "PRs that aren't linked to an accepted issue are closed automatically, with",
+      "params": {}
+    },
+    {
+      "id": "issue_approval",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "start from an issue a maintainer has labeled `accepted`",
+      "params": {
+        "label": "accepted"
+      }
+    },
+    {
+      "id": "ai_accountability",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "You must understand, and be able to explain and defend, every line you",
+      "params": {}
+    },
+    {
+      "id": "ai_disclosure",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "Note the tooling you used in the PR description.",
+      "params": {}
+    },
+    {
+      "id": "pr_title_format",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "The PR Title Lint check fails until the title follows this format; editing the",
+      "params": {
+        "style": "conventional commits"
+      }
+    },
+    {
+      "id": "pr_template",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "Fill in the PR template and, when addressing an accepted issue, reference it",
+      "params": {}
+    },
+    {
+      "id": "run_checks",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "`make check` and `make test` before pushing.",
+      "params": {
+        "command": "make check"
+      }
+    },
+    {
+      "id": "focused_pr",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "one issue per PR — no bundled",
+      "params": {}
+    },
+    {
+      "id": "tests_required",
+      "level": "recommended",
+      "file": "AGENTS.md",
+      "quote": "Add a focused test that cancels or fails mid-await,",
+      "params": {}
+    }
+  ]
+}

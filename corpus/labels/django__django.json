@@ -1,0 +1,63 @@
+{
+  "repo": "django/django",
+  "rules": [
+    {
+      "id": "issue_first",
+      "level": "required",
+      "file": "CONTRIBUTING.rst",
+      "quote": "**Warning: non-trivial pull requests (anything more than fixing a typo) without",
+      "params": {}
+    },
+    {
+      "id": "ai_disclosure",
+      "level": "required",
+      "file": ".github/pull_request_template.md",
+      "quote": "#### AI Assistance Disclosure (REQUIRED)",
+      "params": {}
+    },
+    {
+      "id": "ai_accountability",
+      "level": "required",
+      "file": ".github/pull_request_template.md",
+      "quote": "I have disclosed which ones, and fully reviewed and verified their output.",
+      "params": {}
+    },
+    {
+      "id": "pr_template",
+      "level": "recommended",
+      "file": ".github/pull_request_template.md",
+      "quote": "#### Checklist",
+      "params": {}
+    },
+    {
+      "id": "commit_format",
+      "level": "recommended",
+      "file": ".github/pull_request_template.md",
+      "quote": "The commit message is written in past tense, mentions the ticket number (if applicable), and ends with a period",
+      "params": {
+        "style": "past tense, mentions the ticket number, ends with a period"
+      }
+    },
+    {
+      "id": "tests_required",
+      "level": "recommended",
+      "file": ".github/pull_request_template.md",
+      "quote": "I have added or updated relevant tests.",
+      "params": {}
+    },
+    {
+      "id": "docs_update",
+      "level": "recommended",
+      "file": ".github/pull_request_template.md",
+      "quote": "I have added or updated relevant docs, including release notes if applicable.",
+      "params": {}
+    },
+    {
+      "id": "changelog_entry",
+      "level": "recommended",
+      "file": ".github/pull_request_template.md",
+      "quote": "I have added or updated relevant docs, including release notes if applicable.",
+      "params": {}
+    }
+  ]
+}

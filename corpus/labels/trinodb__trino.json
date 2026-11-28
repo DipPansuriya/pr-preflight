@@ -1,0 +1,56 @@
+{
+  "repo": "trinodb/trino",
+  "rules": [
+    {
+      "id": "cla",
+      "level": "required",
+      "file": ".github/CONTRIBUTING.md",
+      "quote": "In order to accept your pull request, we need you to [submit a CLA](https://github.com/trinodb/cla).",
+      "params": {}
+    },
+    {
+      "id": "commit_format",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "Commit messages: the [check-commit-messages policy](https://github.com/airlift/github-actions/tree/main/check-commit-messages#policy),",
+      "params": {}
+    },
+    {
+      "id": "commit_hygiene",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "Commit structure: the `check-commits-dispatcher` and `check-commit` jobs in the same file.",
+      "params": {}
+    },
+    {
+      "id": "run_checks",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "Run `mvnd airstyle:format` after Java edits",
+      "params": {
+        "command": "mvnd airstyle:format"
+      }
+    },
+    {
+      "id": "pr_template",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "Pull request description: [`.github/workflows/pr-description-check.yml`](.github/workflows/pr-description-check.yml).",
+      "params": {}
+    },
+    {
+      "id": "changelog_entry",
+      "level": "recommended",
+      "file": ".github/pull_request_template.md",
+      "quote": "Propose a release note if you can.",
+      "params": {}
+    },
+    {
+      "id": "issue_first",
+      "level": "recommended",
+      "file": ".github/pull_request_template.md",
+      "quote": "## Additional context and related issues",
+      "params": {}
+    }
+  ]
+}

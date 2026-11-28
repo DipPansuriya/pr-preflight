@@ -1,0 +1,85 @@
+{
+  "repo": "langchain-ai/langchain",
+  "rules": [
+    {
+      "id": "pr_template",
+      "level": "recommended",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "Follow these steps to have your pull request considered as ready for review.",
+      "params": {}
+    },
+    {
+      "id": "pr_title_format",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "All titles must include a scope with no exceptions — even for the main `langchain` package.",
+      "params": {
+        "style": "conventional commits"
+      }
+    },
+    {
+      "id": "commit_format",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "All titles must include a scope with no exceptions — even for the main `langchain` package.",
+      "params": {
+        "style": "conventional commits"
+      }
+    },
+    {
+      "id": "issue_first",
+      "level": "required",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "All external PRs must link to an issue or discussion where a solution has been approved by a maintainer, and you must be assigned to that issue.",
+      "params": {}
+    },
+    {
+      "id": "issue_approval",
+      "level": "required",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "PRs without prior approval will be closed.",
+      "params": {}
+    },
+    {
+      "id": "run_checks",
+      "level": "required",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "Run `make format`, `make lint` and `make test` from the root of the package(s) you've modified.",
+      "params": {
+        "command": "make format && make lint && make test"
+      }
+    },
+    {
+      "id": "tests_required",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "Every new feature or bugfix MUST be covered by unit tests.",
+      "params": {}
+    },
+    {
+      "id": "ai_disclosure",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "Add a brief disclaimer noting AI-agent involvement in the contribution.",
+      "params": {}
+    },
+    {
+      "id": "agent_restrictions",
+      "level": "required",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "If you paste a large clearly AI generated description here your PR may be IGNORED or CLOSED!",
+      "params": {
+        "actions": [
+          "write PR descriptions"
+        ]
+      }
+    },
+    {
+      "id": "focused_pr",
+      "level": "recommended",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "PRs should not touch more than one package unless absolutely necessary.",
+      "params": {}
+    }
+  ]
+}

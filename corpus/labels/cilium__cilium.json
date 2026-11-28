@@ -1,0 +1,75 @@
+{
+  "repo": "cilium/cilium",
+  "rules": [
+    {
+      "id": "pr_template",
+      "level": "recommended",
+      "file": ".github/pull_request_template.md",
+      "quote": "Please ensure your pull request adheres to the following guidelines:",
+      "params": {}
+    },
+    {
+      "id": "tests_required",
+      "level": "recommended",
+      "file": ".github/pull_request_template.md",
+      "quote": "All code is covered by unit and/or runtime tests where feasible.",
+      "params": {}
+    },
+    {
+      "id": "dco",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "Commits need a `Signed-off-by:` from a real identity.",
+      "params": {}
+    },
+    {
+      "id": "ai_disclosure",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "Agents MUST always remind their users to provide an honest, accurate [AI Influence Level (AIL)](https://danielmiessler.com/blog/ai-influence-level-ail) score.",
+      "params": {}
+    },
+    {
+      "id": "agent_restrictions",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "Agents MUST NOT submit pull requests to the Cilium organization on the user's behalf.",
+      "params": {
+        "actions": [
+          "open PRs",
+          "write PR descriptions",
+          "post comments",
+          "open issues"
+        ]
+      }
+    },
+    {
+      "id": "ai_accountability",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "The human responsible for driving the model is always 100% responsible for the contents of each commit.",
+      "params": {}
+    },
+    {
+      "id": "run_checks",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "All changes submitted to this repo MUST be tested in a live cluster before being submitted.",
+      "params": {}
+    },
+    {
+      "id": "changelog_entry",
+      "level": "recommended",
+      "file": ".github/pull_request_template.md",
+      "quote": "Provide a title or release-note blurb suitable for the release notes.",
+      "params": {}
+    },
+    {
+      "id": "commit_format",
+      "level": "recommended",
+      "file": ".github/pull_request_template.md",
+      "quote": "All commits contain a well written commit description including a title,",
+      "params": {}
+    }
+  ]
+}

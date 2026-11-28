@@ -1,0 +1,464 @@
+{
+ "ml-explore/mlx-lm": {
+  "repo": "ml-explore/mlx-lm",
+  "sha": "6fe0ce48c90cec11f2c305830ceba461051c33b2",
+  "files": [
+   "AGENTS.md",
+   "CLAUDE.md",
+   "CONTRIBUTING.md",
+   ".github/PULL_REQUEST_TEMPLATE/new_model.md",
+   ".github/pull_request_template.md"
+  ]
+ },
+ "UKGovernmentBEIS/inspect_ai": {
+  "repo": "UKGovernmentBEIS/inspect_ai",
+  "sha": "32f7dfe48b891157f24d459e4bc875580b650edc",
+  "files": [
+   "AGENTS.md",
+   "CLAUDE.md",
+   "CONTRIBUTING.md",
+   ".github/pull_request_template.md"
+  ]
+ },
+ "ghostty-org/ghostty": {
+  "repo": "ghostty-org/ghostty",
+  "sha": "ef85c9cad60caa9b4a9f14fc06868b969e2d74d8",
+  "files": [
+   "AGENTS.md",
+   "AI_POLICY.md",
+   "CONTRIBUTING.md"
+  ]
+ },
+ "curl/curl": {
+  "repo": "curl/curl",
+  "sha": "23256cf755a998b633bd86b91e0c371ee29133df",
+  "files": [
+   ".github/CONTRIBUTING.md",
+   ".github/pull_request_template.md"
+  ]
+ },
+ "servo/servo": {
+  "repo": "servo/servo",
+  "sha": "26c7868903247e686fa38d3f4aa970c7078f732c",
+  "files": [
+   "CONTRIBUTING.md",
+   "PULL_REQUEST_TEMPLATE.md"
+  ]
+ },
+ "ggml-org/llama.cpp": {
+  "repo": "ggml-org/llama.cpp",
+  "sha": "115deee8ecfbbacb1ab8a6137b62aac1f2f0724d",
+  "files": [
+   "AGENTS.md",
+   "CLAUDE.md",
+   "CONTRIBUTING.md",
+   ".github/pull_request_template.md"
+  ]
+ },
+ "python/cpython": {
+  "repo": "python/cpython",
+  "sha": "a32f37ed99a37d188897b6071020007ec91cdb29",
+  "files": [
+   "AGENTS.md",
+   ".github/CONTRIBUTING.rst",
+   ".github/PULL_REQUEST_TEMPLATE.md"
+  ]
+ },
+ "django/django": {
+  "repo": "django/django",
+  "sha": "c896b3e536e55ca6cf55515b236ba11cfda072b0",
+  "files": [
+   "CONTRIBUTING.rst",
+   ".github/copilot-instructions.md",
+   ".github/pull_request_template.md"
+  ]
+ },
+ "pytorch/pytorch": {
+  "repo": "pytorch/pytorch",
+  "sha": "78d6eb5753f514bfb70eea73e46a9a606127417e",
+  "files": [
+   "AGENTS.md",
+   "AI_POLICY.md",
+   "CLAUDE.md",
+   "CONTRIBUTING.md",
+   ".github/PULL_REQUEST_TEMPLATE.md",
+   ".github/copilot-instructions.md"
+  ]
+ },
+ "huggingface/transformers": {
+  "repo": "huggingface/transformers",
+  "sha": "518453161921c2e908a64913949dbaaafba64e3e",
+  "files": [
+   "AGENTS.md",
+   "CLAUDE.md",
+   "CONTRIBUTING.md",
+   "GEMINI.md",
+   ".github/PULL_REQUEST_TEMPLATE.md"
+  ]
+ },
+ "langchain-ai/langchain": {
+  "repo": "langchain-ai/langchain",
+  "sha": "9b20d9eb98c1d7daaa86924f45fa608635d70fae",
+  "files": [
+   "AGENTS.md",
+   ".github/PULL_REQUEST_TEMPLATE.md"
+  ]
+ },
+ "vllm-project/vllm": {
+  "repo": "vllm-project/vllm",
+  "sha": "63bcaee474196b19be52910cd7342d1920ea344a",
+  "files": [
+   "AGENTS.md",
+   ".github/CONTRIBUTING.md",
+   ".github/PULL_REQUEST_TEMPLATE.md"
+  ]
+ },
+ "ollama/ollama": {
+  "repo": "ollama/ollama",
+  "sha": "d227b7e210b569e9e01c6b4b0c40748e73dcd01a",
+  "files": [
+   "AGENTS.md",
+   "CLAUDE.md",
+   "CONTRIBUTING.md"
+  ]
+ },
+ "astral-sh/ruff": {
+  "repo": "astral-sh/ruff",
+  "sha": "3b60cb5f7c6317603bbbca74801fb5e3cee07be9",
+  "files": [
+   "AGENTS.md",
+   "CLAUDE.md",
+   "CONTRIBUTING.md",
+   ".github/PULL_REQUEST_TEMPLATE.md"
+  ]
+ },
+ "astral-sh/uv": {
+  "repo": "astral-sh/uv",
+  "sha": "9bf01bef71c76643290ca17635970076fab1bd0d",
+  "files": [
+   "AGENTS.md",
+   "CONTRIBUTING.md",
+   ".github/PULL_REQUEST_TEMPLATE.md"
+  ]
+ },
+ "pydantic/pydantic": {
+  "repo": "pydantic/pydantic",
+  "sha": "6449f80db0214a95178b6b80a3613451b924a4f1",
+  "files": [
+   "AGENTS.md",
+   "CONTRIBUTING.md",
+   ".github/PULL_REQUEST_TEMPLATE.md",
+   "docs/contributing.md"
+  ]
+ },
+ "fastapi/fastapi": {
+  "repo": "fastapi/fastapi",
+  "sha": "05e6df7e906c3decba377c37548019973f40bf15",
+  "files": []
+ },
+ "microsoft/vscode": {
+  "repo": "microsoft/vscode",
+  "sha": "7f699fc83cead2d9e0ceb501ca66340023907646",
+  "files": [
+   "AGENTS.md",
+   "CONTRIBUTING.md",
+   ".github/copilot-instructions.md",
+   ".github/pull_request_template.md"
+  ]
+ },
+ "facebook/react": {
+  "repo": "facebook/react",
+  "sha": "edae846a9a17442c00429f2b15375afbfa0376c9",
+  "files": [
+   "CLAUDE.md",
+   "CONTRIBUTING.md",
+   ".github/PULL_REQUEST_TEMPLATE.md"
+  ]
+ },
+ "vercel/next.js": {
+  "repo": "vercel/next.js",
+  "sha": "91488f9db32a19b02e6756a4bcdb34fa487ef52f",
+  "files": [
+   "AGENTS.md",
+   "contributing.md",
+   ".github/AGENTS.md",
+   ".github/pull_request_template.md"
+  ]
+ },
+ "nodejs/node": {
+  "repo": "nodejs/node",
+  "sha": "215f24a88dfcb1fdd099a3560e46d5767d70c6cb",
+  "files": [
+   "AGENTS.md",
+   "CONTRIBUTING.md",
+   ".github/PULL_REQUEST_TEMPLATE.md"
+  ]
+ },
+ "kubernetes/kubernetes": {
+  "repo": "kubernetes/kubernetes",
+  "sha": "ce9710e510979a14cdbe27f70fd695cf5a703db7",
+  "files": [
+   "AGENTS.md",
+   "CONTRIBUTING.md",
+   ".github/PULL_REQUEST_TEMPLATE.md"
+  ]
+ },
+ "rust-lang/rust": {
+  "repo": "rust-lang/rust",
+  "sha": "827e6c852f2ea86ef5eecd72a05671b2253fceb0",
+  "files": [
+   "AGENTS.md",
+   "CONTRIBUTING.md",
+   ".github/pull_request_template.md"
+  ]
+ },
+ "denoland/deno": {
+  "repo": "denoland/deno",
+  "sha": "d196f635fe1aa5204dcf1dd212295bf7ce9cf0f5",
+  "files": [
+   "CLAUDE.md",
+   ".github/CONTRIBUTING.md",
+   ".github/PULL_REQUEST_TEMPLATE.md",
+   ".github/copilot-instructions.md"
+  ]
+ },
+ "oven-sh/bun": {
+  "repo": "oven-sh/bun",
+  "sha": "e3bbc3fc386568632efa0bc2f62b271716f714ee",
+  "files": [
+   "AGENTS.md",
+   "CLAUDE.md",
+   "CONTRIBUTING.md",
+   ".github/pull_request_template.md"
+  ]
+ },
+ "tauri-apps/tauri": {
+  "repo": "tauri-apps/tauri",
+  "sha": "9379ff12ec0d87b969bb3e845acc5e34f19f5b31",
+  "files": [
+   ".github/CONTRIBUTING.md",
+   ".github/PULL_REQUEST_TEMPLATE.md"
+  ]
+ },
+ "sveltejs/svelte": {
+  "repo": "sveltejs/svelte",
+  "sha": "b3d8f3e68d996ba3bfc9e26010b80c080d689e02",
+  "files": [
+   "AGENTS.md",
+   "CONTRIBUTING.md",
+   ".github/PULL_REQUEST_TEMPLATE.md"
+  ]
+ },
+ "vuejs/core": {
+  "repo": "vuejs/core",
+  "sha": "f03b8ef784ff258dd84f5107d91534d437bbf378",
+  "files": [
+   ".github/contributing.md"
+  ]
+ },
+ "typescript-eslint/typescript-eslint": {
+  "repo": "typescript-eslint/typescript-eslint",
+  "sha": "904973196321a8b480ae4da7414c7dfbd2dbc9ac",
+  "files": [
+   "CONTRIBUTING.md",
+   ".github/PULL_REQUEST_TEMPLATE/typescript_version_upgrade.md",
+   ".github/pull_request_template.md",
+   "docs/Contributing.mdx"
+  ]
+ },
+ "eslint/eslint": {
+  "repo": "eslint/eslint",
+  "sha": "e369c141c215a3a2a981bad443c3c0199bc6c0a5",
+  "files": [
+   "AGENTS.md",
+   "CONTRIBUTING.md",
+   ".github/PULL_REQUEST_TEMPLATE.md"
+  ]
+ },
+ "prettier/prettier": {
+  "repo": "prettier/prettier",
+  "sha": "ecd7fc5529548a6f9df4f82dce9c023d8b696fd0",
+  "files": [
+   "CONTRIBUTING.md",
+   ".github/PULL_REQUEST_TEMPLATE.md"
+  ]
+ },
+ "numpy/numpy": {
+  "repo": "numpy/numpy",
+  "sha": "61ae52f1aef6b3a4e2d62af9ea830cc24a7784bb",
+  "files": [
+   "CONTRIBUTING.rst",
+   ".github/CONTRIBUTING.md",
+   ".github/PULL_REQUEST_TEMPLATE.md"
+  ]
+ },
+ "pandas-dev/pandas": {
+  "repo": "pandas-dev/pandas",
+  "sha": "cba083cdf1fdcb722e29eb9c37f8749d63b21fe9",
+  "files": [
+   "AGENTS.md",
+   ".github/PULL_REQUEST_TEMPLATE.md"
+  ]
+ },
+ "scikit-learn/scikit-learn": {
+  "repo": "scikit-learn/scikit-learn",
+  "sha": "fc603cdfb7d5cd601cbd075165626d102c8af226",
+  "files": [
+   "AGENTS.md",
+   "CONTRIBUTING.md",
+   ".github/PULL_REQUEST_TEMPLATE.md"
+  ]
+ },
+ "matplotlib/matplotlib": {
+  "repo": "matplotlib/matplotlib",
+  "sha": "6b0c60d497c5ff5e8a2fe0ee7c480d1bf7ed8362",
+  "files": [
+   ".github/CONTRIBUTING.md",
+   ".github/PULL_REQUEST_TEMPLATE.md"
+  ]
+ },
+ "sympy/sympy": {
+  "repo": "sympy/sympy",
+  "sha": "5900d4a85367e3a0137a34d9bca644304ece3949",
+  "files": [
+   "AGENTS.md",
+   "CLAUDE.md",
+   "CONTRIBUTING.md",
+   ".github/PULL_REQUEST_TEMPLATE.md"
+  ]
+ },
+ "stanfordnlp/dspy": {
+  "repo": "stanfordnlp/dspy",
+  "sha": "644e1a93d52805fe19b796750e63e6590e2ae905",
+  "files": [
+   "CONTRIBUTING.md",
+   ".github/PULL_REQUEST_TEMPLATE/pull_request_template.md"
+  ]
+ },
+ "nltk/nltk": {
+  "repo": "nltk/nltk",
+  "sha": "0ed5528a28c40e8071fe54cf370fc3020a287496",
+  "files": [
+   "CONTRIBUTING.md"
+  ]
+ },
+ "trinodb/trino": {
+  "repo": "trinodb/trino",
+  "sha": "6eec1532bbbc73edf81ca2a4adaece822f98fffd",
+  "files": [
+   "AGENTS.md",
+   ".github/CONTRIBUTING.md",
+   ".github/pull_request_template.md"
+  ]
+ },
+ "apache/airflow": {
+  "repo": "apache/airflow",
+  "sha": "d900cf21c2ca8bbba5da9b061d3fb12475d6f115",
+  "files": [
+   "AGENTS.md",
+   "CONTRIBUTING.rst",
+   ".github/AGENTS.md",
+   ".github/PULL_REQUEST_TEMPLATE.md"
+  ]
+ },
+ "home-assistant/core": {
+  "repo": "home-assistant/core",
+  "sha": "d196f8e1c81f381e13aff5c16173a065e4d63d8a",
+  "files": [
+   "AGENTS.md",
+   "AI_POLICY.md",
+   "CONTRIBUTING.md",
+   ".github/PULL_REQUEST_TEMPLATE.md"
+  ]
+ },
+ "godotengine/godot": {
+  "repo": "godotengine/godot",
+  "sha": "7c97c297793ce4711679491d34693a5719a79ebe",
+  "files": [
+   "CONTRIBUTING.md",
+   ".github/PULL_REQUEST_TEMPLATE.md"
+  ]
+ },
+ "neovim/neovim": {
+  "repo": "neovim/neovim",
+  "sha": "7fea6d0e7c2e5929733a5bcc7b478fd8544a873b",
+  "files": [
+   "AGENTS.md",
+   "CONTRIBUTING.md"
+  ]
+ },
+ "zed-industries/zed": {
+  "repo": "zed-industries/zed",
+  "sha": "ec7624f16526fe9756bcb9e097e6a38c4d919d23",
+  "files": [
+   "AGENTS.md",
+   "CONTRIBUTING.md",
+   ".github/pull_request_template.md",
+   "docs/AGENTS.md"
+  ]
+ },
+ "go-gitea/gitea": {
+  "repo": "go-gitea/gitea",
+  "sha": "b08f5fad30593abc2408e479a0ab69bc78ad60dd",
+  "files": [
+   "AGENTS.md",
+   "CONTRIBUTING.md",
+   ".github/pull_request_template.md"
+  ]
+ },
+ "moby/moby": {
+  "repo": "moby/moby",
+  "sha": "645f1c4c50c2d98934d5b099d65811f0f0e71129",
+  "files": [
+   "AGENTS.md",
+   "CLAUDE.md",
+   "CONTRIBUTING.md",
+   ".github/PULL_REQUEST_TEMPLATE.md",
+   ".github/copilot-instructions.md"
+  ]
+ },
+ "cilium/cilium": {
+  "repo": "cilium/cilium",
+  "sha": "d74ff6dc27591314b51e6b12cf59012f22f7735c",
+  "files": [
+   "AGENTS.md",
+   "CONTRIBUTING.md",
+   ".github/pull_request_template.md"
+  ]
+ },
+ "grafana/grafana": {
+  "repo": "grafana/grafana",
+  "sha": "ec2981390a5e11c3fd10f34abc3f59feb01157bb",
+  "files": [
+   "AGENTS.md",
+   "AI_POLICY.md",
+   "CLAUDE.md",
+   "CONTRIBUTING.md",
+   ".github/AGENTS.md",
+   ".github/PULL_REQUEST_TEMPLATE.md",
+   "docs/AGENTS.md"
+  ]
+ },
+ "electron/electron": {
+  "repo": "electron/electron",
+  "sha": "b5e057bafe526dea89ee79d024da6bce638dbe18",
+  "files": [
+   "CLAUDE.md",
+   "CONTRIBUTING.md",
+   ".github/PULL_REQUEST_TEMPLATE.md",
+   ".github/copilot-instructions.md",
+   "docs/CLAUDE.md"
+  ]
+ },
+ "BerriAI/litellm": {
+  "repo": "BerriAI/litellm",
+  "sha": "0f39d0cc18555c0c93cdf3cbced9d0cdac827f10",
+  "files": [
+   "AGENTS.md",
+   ".github/AGENTS.md",
+   ".github/CONTRIBUTING.md",
+   ".github/PULL_REQUEST_TEMPLATE/general.md",
+   ".github/PULL_REQUEST_TEMPLATE/rust.md"
+  ]
+ }
+}

@@ -1,0 +1,58 @@
+{
+  "repo": "prettier/prettier",
+  "rules": [
+    {
+      "id": "pr_template",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "pull requests that do not follow the template may be closed without review",
+      "params": {}
+    },
+    {
+      "id": "changelog_entry",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "After opening a PR, describe your changes in a file in the `changelog_unreleased` directory",
+      "params": {
+        "path": "changelog_unreleased/"
+      }
+    },
+    {
+      "id": "tests_required",
+      "level": "recommended",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "I’ve added tests to confirm my change works.",
+      "params": {}
+    },
+    {
+      "id": "docs_update",
+      "level": "recommended",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "(If changing the API or CLI) I’ve documented the changes I’ve made (in the `docs/` directory).",
+      "params": {}
+    },
+    {
+      "id": "run_checks",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "Always update the snapshots when opening a PR.",
+      "params": {
+        "command": "yarn test -u"
+      }
+    },
+    {
+      "id": "ai_accountability",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "Only submit code you fully understand and have tested.",
+      "params": {}
+    },
+    {
+      "id": "ai_disclosure",
+      "level": "recommended",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "I did _not_ use AI to generate this PR.",
+      "params": {}
+    }
+  ]
+}

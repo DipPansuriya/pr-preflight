@@ -1,0 +1,35 @@
+{
+  "repo": "python/cpython",
+  "rules": [
+    {
+      "id": "pr_title_format",
+      "level": "recommended",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "It should be in the following format:",
+      "params": {
+        "style": "gh-NNNNNN: Summary of the changes made"
+      }
+    },
+    {
+      "id": "issue_first",
+      "level": "required",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "Most PRs will require an issue number. Trivial changes, like fixing a typo, do not need an issue.",
+      "params": {}
+    },
+    {
+      "id": "focused_pr",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "Make minimal, focused changes.",
+      "params": {}
+    },
+    {
+      "id": "tests_required",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "Write tests that exercise the change.",
+      "params": {}
+    }
+  ]
+}

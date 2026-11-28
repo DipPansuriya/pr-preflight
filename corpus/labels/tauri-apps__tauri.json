@@ -1,0 +1,62 @@
+{
+  "repo": "tauri-apps/tauri",
+  "rules": [
+    {
+      "id": "ai_accountability",
+      "level": "required",
+      "file": ".github/CONTRIBUTING.md",
+      "quote": "Review and test all LLM-generated content before submitting, you're the one responsible for it, not the AI.",
+      "params": {}
+    },
+    {
+      "id": "agent_restrictions",
+      "level": "required",
+      "file": ".github/CONTRIBUTING.md",
+      "quote": "Don't use AI to respond to review comments (except for translations).",
+      "params": {
+        "actions": [
+          "respond to review comments"
+        ]
+      }
+    },
+    {
+      "id": "issue_first",
+      "level": "recommended",
+      "file": ".github/CONTRIBUTING.md",
+      "quote": "Ideally you should open a suggestion issue first and have it greenlighted before working on it.",
+      "params": {}
+    },
+    {
+      "id": "issue_approval",
+      "level": "recommended",
+      "file": ".github/CONTRIBUTING.md",
+      "quote": "Ideally you should open a suggestion issue first and have it greenlighted before working on it.",
+      "params": {}
+    },
+    {
+      "id": "pr_title_format",
+      "level": "recommended",
+      "file": ".github/CONTRIBUTING.md",
+      "quote": "If you are resolving a special issue, add `(fix: #xxxx[,#xxx])` (#xxxx is the issue id) in your PR title for a better release log",
+      "params": {}
+    },
+    {
+      "id": "changelog_entry",
+      "level": "recommended",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "3. If this change requires a new version, then add a change file in `.changes` directory with the appropriate bump",
+      "params": {
+        "path": ".changes"
+      }
+    },
+    {
+      "id": "run_checks",
+      "level": "recommended",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "5. Ensure `cargo test` and `cargo clippy` passes.",
+      "params": {
+        "command": "cargo test"
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "repo": "astral-sh/ruff",
+  "rules": [
+    {
+      "id": "pr_template",
+      "level": "recommended",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "To help us out with reviewing, please consider the following:",
+      "params": {}
+    },
+    {
+      "id": "issue_first",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "Please do not open pull requests for new features without prior discussion.",
+      "params": {}
+    },
+    {
+      "id": "issue_approval",
+      "level": "recommended",
+      "file": "CONTRIBUTING.md",
+      "quote": "Please check in with us before starting work on an issue that has not been labeled as appropriate",
+      "params": {}
+    },
+    {
+      "id": "ai_accountability",
+      "level": "recommended",
+      "file": "CONTRIBUTING.md",
+      "quote": "successful contribution should still be carefully reviewed by you and the",
+      "params": {}
+    },
+    {
+      "id": "run_checks",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "Prior to opening a pull request, ensure that your code has been auto-formatted,",
+      "params": {
+        "command": "uv run --only-dev --locked prek run --all-files"
+      }
+    },
+    {
+      "id": "pr_title_format",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "If your pull request relates to a specific lint rule, include the category and rule code or name in",
+      "params": {
+        "style": "[linter] summary (CODE)"
+      }
+    },
+    {
+      "id": "tests_required",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "Add proper [testing](#rule-testing-fixtures-and-snapshots) for your rule.",
+      "params": {}
+    },
+    {
+      "id": "docs_update",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "Update the generated files (documentation and generated code).",
+      "params": {}
+    }
+  ]
+}

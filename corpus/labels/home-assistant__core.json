@@ -1,0 +1,60 @@
+{
+  "repo": "home-assistant/core",
+  "rules": [
+    {
+      "id": "ai_accountability",
+      "level": "required",
+      "file": "AI_POLICY.md",
+      "quote": "All contributions must be reviewed and understood by the contributor before submission.",
+      "params": {}
+    },
+    {
+      "id": "agent_restrictions",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "Do not open issues or pull requests autonomously, and do not post comments on behalf of",
+      "params": {
+        "actions": [
+          "open PRs",
+          "open issues",
+          "post comments"
+        ]
+      }
+    },
+    {
+      "id": "pr_template",
+      "level": "required",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "Please, DO NOT DELETE ANY TEXT from this template! (unless instructed).",
+      "params": {}
+    },
+    {
+      "id": "run_checks",
+      "level": "required",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "Local tests pass. **Your PR cannot be merged unless tests pass**",
+      "params": {}
+    },
+    {
+      "id": "tests_required",
+      "level": "recommended",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "Tests have been added to verify that the new code works.",
+      "params": {}
+    },
+    {
+      "id": "docs_update",
+      "level": "recommended",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "Documentation added/updated for [www.home-assistant.io][docs-repository]",
+      "params": {}
+    },
+    {
+      "id": "focused_pr",
+      "level": "recommended",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "split it into multiple PRs. This makes things easier and faster to code review.",
+      "params": {}
+    }
+  ]
+}

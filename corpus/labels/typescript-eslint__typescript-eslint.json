@@ -1,0 +1,42 @@
+{
+  "repo": "typescript-eslint/typescript-eslint",
+  "rules": [
+    {
+      "id": "pr_template",
+      "level": "recommended",
+      "file": ".github/pull_request_template.md",
+      "quote": "Please fill out all fields below and make sure each item is true and [x] checked.",
+      "params": {}
+    },
+    {
+      "id": "issue_first",
+      "level": "recommended",
+      "file": ".github/pull_request_template.md",
+      "quote": "- [ ] Addresses an existing open issue: fixes #000",
+      "params": {}
+    },
+    {
+      "id": "issue_approval",
+      "level": "recommended",
+      "file": ".github/pull_request_template.md",
+      "quote": "- [ ] That issue was marked as [accepting prs]",
+      "params": {
+        "label": "accepting prs"
+      }
+    },
+    {
+      "id": "tests_required",
+      "level": "recommended",
+      "file": ".github/PULL_REQUEST_TEMPLATE/typescript_version_upgrade.md",
+      "quote": "I have added new tests for the features introduced in this newer version of TypeScript",
+      "params": {}
+    },
+    {
+      "id": "run_checks",
+      "level": "recommended",
+      "file": ".github/PULL_REQUEST_TEMPLATE/typescript_version_upgrade.md",
+      "quote": "I have run the existing tests to make sure they still pass, or made any required updates",
+      "params": {}
+    }
+  ]
+}

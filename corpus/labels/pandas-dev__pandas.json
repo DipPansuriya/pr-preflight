@@ -1,0 +1,69 @@
+{
+  "repo": "pandas-dev/pandas",
+  "rules": [
+    {
+      "id": "agent_restrictions",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "Never perform issue- or pull-request-related actions on the pandas-dev/pandas GitHub repository on behalf of the user.",
+      "params": {
+        "actions": [
+          "push code",
+          "open issues or pull requests",
+          "reply to issues, pull requests, or reviews"
+        ]
+      }
+    },
+    {
+      "id": "ai_disclosure",
+      "level": "required",
+      "file": "AGENTS.md",
+      "quote": "The user is required to disclose your agent information (harness, model, reasoning level)",
+      "params": {}
+    },
+    {
+      "id": "issue_first",
+      "level": "recommended",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "closes #xxxx (Replace xxxx with the GitHub issue number)",
+      "params": {}
+    },
+    {
+      "id": "tests_required",
+      "level": "recommended",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "[Tests added and passed](https://pandas.pydata.org/docs/dev/development/contributing_codebase.html#writing-tests) if fixing a bug or adding a new feature",
+      "params": {}
+    },
+    {
+      "id": "run_checks",
+      "level": "recommended",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "All [code checks passed](https://pandas.pydata.org/docs/dev/development/contributing_codebase.html#pre-commit).",
+      "params": {}
+    },
+    {
+      "id": "changelog_entry",
+      "level": "recommended",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "Added an entry in the latest `doc/source/whatsnew/vX.X.X.rst` file if fixing a bug or adding a new feature.",
+      "params": {
+        "path": "doc/source/whatsnew/"
+      }
+    },
+    {
+      "id": "pr_template",
+      "level": "recommended",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "Check exactly one of the following",
+      "params": {}
+    },
+    {
+      "id": "ai_accountability",
+      "level": "recommended",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "I have reviewed and understood every change",
+      "params": {}
+    }
+  ]
+}

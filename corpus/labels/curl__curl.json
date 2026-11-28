@@ -1,0 +1,12 @@
+{
+  "repo": "curl/curl",
+  "rules": [
+    {
+      "id": "ai_accountability",
+      "level": "required",
+      "file": ".github/pull_request_template.md",
+      "quote": "If you cannot understand or explain your work without using",
+      "params": {}
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "repo": "facebook/react",
+  "rules": [
+    {
+      "id": "pr_template",
+      "level": "required",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "If you leave this empty, your PR will very likely be closed.",
+      "params": {}
+    },
+    {
+      "id": "run_checks",
+      "level": "recommended",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "Ensure the test suite passes (`yarn test`).",
+      "params": {
+        "command": "yarn test"
+      }
+    },
+    {
+      "id": "tests_required",
+      "level": "recommended",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "If you've fixed a bug or added code that should be tested, add tests!",
+      "params": {}
+    },
+    {
+      "id": "cla",
+      "level": "recommended",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "If you haven't already, complete the CLA.",
+      "params": {}
+    }
+  ]
+}

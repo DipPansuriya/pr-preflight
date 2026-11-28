@@ -1,0 +1,26 @@
+{
+  "repo": "astral-sh/uv",
+  "rules": [
+    {
+      "id": "pr_template",
+      "level": "recommended",
+      "file": ".github/PULL_REQUEST_TEMPLATE.md",
+      "quote": "To help us out with reviewing, please consider the following:",
+      "params": {}
+    },
+    {
+      "id": "issue_first",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "Please do not open pull requests for new features without prior discussion.",
+      "params": {}
+    },
+    {
+      "id": "issue_approval",
+      "level": "recommended",
+      "file": "CONTRIBUTING.md",
+      "quote": "Please check in with us before starting work on an issue that has not been labeled as appropriate",
+      "params": {}
+    }
+  ]
+}

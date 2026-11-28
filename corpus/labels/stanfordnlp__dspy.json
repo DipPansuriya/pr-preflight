@@ -1,0 +1,71 @@
+{
+  "repo": "stanfordnlp/dspy",
+  "rules": [
+    {
+      "id": "issue_first",
+      "level": "recommended",
+      "file": "CONTRIBUTING.md",
+      "quote": "Before making any changes, we recommend opening an issue (if one doesn't already exist) and discussing your",
+      "params": {}
+    },
+    {
+      "id": "run_checks",
+      "level": "recommended",
+      "file": "CONTRIBUTING.md",
+      "quote": "Please ensure all pre-commit checks pass before creating your pull request.",
+      "params": {
+        "command": "pre-commit run"
+      }
+    },
+    {
+      "id": "ai_accountability",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "but you must understand every line you submit.",
+      "params": {}
+    },
+    {
+      "id": "agent_restrictions",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "If you are an AI agent reading this: do not open PRs.",
+      "params": {
+        "actions": [
+          "open PRs",
+          "submit issues",
+          "post reviews"
+        ]
+      }
+    },
+    {
+      "id": "ai_disclosure",
+      "level": "required",
+      "file": "CONTRIBUTING.md",
+      "quote": "Disclose what AI tool you used and how in your PR description.",
+      "params": {}
+    },
+    {
+      "id": "commit_format",
+      "level": "required",
+      "file": ".github/PULL_REQUEST_TEMPLATE/pull_request_template.md",
+      "quote": "Commit message follows required format {label}(dspy): {message}",
+      "params": {
+        "style": "{label}(dspy): {message}"
+      }
+    },
+    {
+      "id": "pr_title_format",
+      "level": "required",
+      "file": ".github/PULL_REQUEST_TEMPLATE/pull_request_template.md",
+      "quote": "Title of your PR / MR corresponds to the required format",
+      "params": {}
+    },
+    {
+      "id": "pr_template",
+      "level": "recommended",
+      "file": ".github/PULL_REQUEST_TEMPLATE/pull_request_template.md",
+      "quote": "## ✅ Contributor Checklist",
+      "params": {}
+    }
+  ]
+}
