@@ -1,0 +1,14 @@
+{
+  "before": {
+    "title": "Handle empty CSV input",
+    "commit": "Handle empty CSV input",
+    "body": "Return an empty result for an empty CSV file.",
+    "files": ["src/csv_reader.py"]
+  },
+  "after": {
+    "title": "fix: handle empty CSV input",
+    "commit": "fix: handle empty CSV input",
+    "body": "## Summary\nReturn an empty result for an empty CSV file.\n\n## Testing\nAdded a regression test for empty input.\n\nAI disclosure: Copilot helped draft the regression test.",
+    "files": ["src/csv_reader.py", "tests/test_csv_reader.py"]
+  }
+}

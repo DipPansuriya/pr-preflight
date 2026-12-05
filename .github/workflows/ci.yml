@@ -32,6 +32,8 @@ jobs:
       - run: ruff check . && ruff format --check .
         if: matrix.os == 'ubuntu-latest'
       - run: pytest -q
+      - name: Reproducible contribution example
+        run: python -X utf8 examples/contribution-check/run.py
 
   corpus:
     # Scores the pattern extractor against the 50 hand-labeled repositories,

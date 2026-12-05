@@ -54,6 +54,17 @@ pipx install pr-preflight     # or: pip install pr-preflight
 Python 3.10+. No runtime dependencies. `gh` (logged in) or `GH_TOKEN` is used for
 GitHub API access when available.
 
+## Reproducible example
+
+[Catch contribution-policy omissions before opening a PR](examples/contribution-check/)
+uses fictional local policies and PR metadata. It shows four blocking findings
+resolved while a CLA check correctly remains manual. It needs no GitHub account,
+network access or LLM.
+
+```sh
+python -X utf8 examples/contribution-check/run.py
+```
+
 ## Usage
 
 ```bash
